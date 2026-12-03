@@ -105,17 +105,17 @@ export function HeroImmersive({
             <div>
               <div className={s.metaLabel}>Formação Atual</div>
               <div className={s.metaValue}>Sistemas para Internet</div>
-              <div className={s.metaSub}>UNIMAM · Extensão PROEX</div>
-            </div>
-            <div>
-              <div className={s.metaLabel}>Base Acadêmica</div>
-              <div className={s.metaValue}>BCET — Exatas</div>
-              <div className={s.metaSub}>UFRB</div>
+              <div className={s.metaSub}>UNIMAM</div>
             </div>
             <div>
               <div className={s.metaLabel}>Atuação Atual</div>
               <div className={s.metaValue}>Desenvolvimento Mobile</div>
               <div className={s.metaSub}>Estágio · {PROFILE.company}</div>
+            </div>
+            <div>
+              <div className={s.metaLabel}>Foco Técnico</div>
+              <div className={s.metaValue}>Mobile · Web · Dados</div>
+              <div className={s.metaSub}>GitHub · UNIMAM</div>
             </div>
             <div>
               <div className={s.metaLabel}>Sincronização</div>

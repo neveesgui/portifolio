@@ -10,11 +10,11 @@ export const PROFILE = {
   nickname: 'Lai',
   handle: 'neveesgui',
   githubUrl: 'https://github.com/neveesgui',
-  role: 'Desenvolvedor Mobile em formação · Sistemas para Internet & BCET',
+  role: 'Desenvolvedor Mobile · Sistemas para Internet (UNIMAM)',
   company: 'Zontek Solutions',
   status: 'Em evolução',
   location: 'Bahia, Brasil',
-  bio: 'Desenvolvendo aplicações mobile, sistemas web resilientes e soluções orientadas a dados. Aqui reúno repositórios reais, mini-códigos de estudo, projetos acadêmicos da UNIMAM/UFRB e marcos da minha evolução técnica.',
+  bio: 'Desenvolvendo aplicações mobile, sistemas web resilientes e soluções orientadas a dados. Aqui reúno repositórios reais, mini-códigos de estudo, projetos acadêmicos da UNIMAM e marcos da minha evolução técnica.',
 };
 
 export const SEED_PROJECTS: PortfolioItem[] = [
