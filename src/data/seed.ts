@@ -14,7 +14,7 @@ export const PROFILE = {
   company: 'Zontek Solutions',
   status: 'Em evolução',
   location: 'Bahia, Brasil',
-  bio: 'Construindo interfaces precisas, sistemas web resilientes e aplicações mobile. Este é meu arquivo vivo: repositórios reais, mini-códigos de estudo, projetos da UNIMAM/UFRB e marcos técnicos registrados no dia a dia.',
+  bio: 'Desenvolvendo aplicações mobile, sistemas web resilientes e soluções orientadas a dados. Aqui reúno repositórios reais, mini-códigos de estudo, projetos acadêmicos da UNIMAM/UFRB e marcos da minha evolução técnica.',
 };
 
 export const SEED_PROJECTS: PortfolioItem[] = [

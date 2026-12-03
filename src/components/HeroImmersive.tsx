@@ -34,6 +34,15 @@ export function HeroImmersive({
         ? `GitHub em cache${syncStatus.lastSyncedAt ? ` · ${syncStatus.lastSyncedAt}` : ''}`
         : 'Curadoria local ativa';
 
+  const syncSummary =
+    syncStatus.github === 'fallback'
+      ? syncStatus.supabase === 'connected'
+        ? 'Supabase · Fallback GitHub'
+        : 'Curadoria local · Fallback'
+      : syncStatus.supabase === 'connected'
+        ? `${githubBadge} · Supabase`
+        : githubBadge;
+
   return (
     <section id="topo" ref={ref} className={s.heroSection}>
       <div className={s.ambientGlow} aria-hidden="true" />
@@ -57,8 +66,7 @@ export function HeroImmersive({
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.06 }}
           >
-            Guilherme Neves{' '}
-            <span className={s.headlineMuted}>(Lai)</span>
+            Guilherme Neves
             <br />
             <span className={s.headlineMuted}>Arquivo Técnico Vivo.</span>
           </motion.h1>
@@ -95,28 +103,26 @@ export function HeroImmersive({
 
           <div className={s.metaGrid}>
             <div>
-              <div className={s.metaLabel}>Formação</div>
+              <div className={s.metaLabel}>Formação Atual</div>
               <div className={s.metaValue}>Sistemas para Internet</div>
               <div className={s.metaSub}>UNIMAM · Extensão PROEX</div>
             </div>
             <div>
-              <div className={s.metaLabel}>Segunda Graduação</div>
+              <div className={s.metaLabel}>Base Acadêmica</div>
               <div className={s.metaValue}>BCET — Exatas</div>
               <div className={s.metaSub}>UFRB</div>
             </div>
             <div>
               <div className={s.metaLabel}>Atuação Atual</div>
-              <div className={s.metaValue}>Mobile em formação</div>
-              <div className={s.metaSub}>{PROFILE.company}</div>
+              <div className={s.metaValue}>Desenvolvimento Mobile</div>
+              <div className={s.metaSub}>Estágio · {PROFILE.company}</div>
             </div>
             <div>
               <div className={s.metaLabel}>Sincronização</div>
               <div className={s.metaValue}>
                 {projectCount} projetos · {snippetCount} snippets
               </div>
-              <div className={s.metaSub}>
-                {githubBadge} · {syncStatus.supabase === 'connected' ? 'Supabase' : 'Fallback'}
-              </div>
+              <div className={s.metaSub}>{syncSummary}</div>
             </div>
           </div>
         </motion.div>
